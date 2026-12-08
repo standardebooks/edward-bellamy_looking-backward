@@ -38,24 +38,24 @@
 		<meta property="file-as" refines="#fulltitle">Looking Backward: 2000–1887</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Science fiction</dc:subject>
-		<dc:subject id="subject-2">Utopias--Fiction</dc:subject>
-		<dc:subject id="subject-3">Social problems--Fiction</dc:subject>
-		<dc:subject id="subject-4">Time travel--Fiction</dc:subject>
-		<dc:subject id="subject-5">Boston (Mass.)--Fiction</dc:subject>
-		<dc:subject id="subject-6">Utopian fiction</dc:subject>
-		<dc:subject id="subject-7">Two thousand, A.D.--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85118629</meta>
+		<dc:subject id="subject-2">Utopias--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008113158</meta>
+		<dc:subject id="subject-3">Social problems--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008111804</meta>
+		<dc:subject id="subject-4">Time travel--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008112697</meta>
+		<dc:subject id="subject-5">Boston (Mass.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2007101816</meta>
+		<dc:subject id="subject-6">Utopian fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">Unknown</meta>
+		<dc:subject id="subject-7">Two thousand, A.D.--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2010117253</meta>
 		<meta property="schema:genre">Satire</meta>
